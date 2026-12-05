@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "akworks": {
+      "type": "http",
+      "url": "https://mcp.akworks.app/mcp"
+    }
+  }
+}

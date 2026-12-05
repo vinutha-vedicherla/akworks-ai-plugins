@@ -1,0 +1,22 @@
+{
+  "name": "akworks",
+  "displayName": "A&K Works",
+  "description": "Free website checks and growth playbooks from A&K Works, plus site care tools for signed-in A&K Works clients.",
+  "version": "0.2.0",
+  "author": {
+    "name": "A & K Works LLC",
+    "email": "support@akworks.app",
+    "url": "https://akworks.app"
+  },
+  "homepage": "https://akworks.app/ai-tools",
+  "repository": "https://github.com/vinutha-vedicherla/akworks-ai-plugins",
+  "license": "MIT",
+  "keywords": [
+    "website",
+    "seo",
+    "site review",
+    "small business",
+    "mcp"
+  ],
+  "logo": "assets/logo.png"
+}

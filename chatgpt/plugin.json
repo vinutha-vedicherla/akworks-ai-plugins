@@ -1,0 +1,52 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "akworks",
+  "version": "0.2.0",
+  "description": "Free website checks and growth playbooks from A&K Works, plus site care tools for signed-in A&K Works clients.",
+  "author": {
+    "name": "A & K Works LLC",
+    "email": "support@akworks.app",
+    "url": "https://akworks.app"
+  },
+  "homepage": "https://akworks.app",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "A&K Works",
+        "shortDescription": "Check and grow your website",
+        "longDescription": "Run a free, rule-based review of any public website, try quick checks (scorecard, findability, doorways, platform rent), read short website-growth playbooks, and see the A&K Works tools. A&K Works clients can sign in with their akworks.app account to check their own site. Read-only: it does not publish or change anything.",
+        "developerName": "A & K Works LLC",
+        "category": "Productivity",
+        "capabilities": [
+          "Review a website",
+          "Quick website checks",
+          "Website growth playbooks",
+          "Client site care"
+        ],
+        "websiteURL": "https://akworks.app",
+        "supportURL": "https://akworks.app/contact",
+        "privacyPolicyURL": "https://akworks.app/privacy",
+        "termsOfServiceURL": "https://akworks.app/terms",
+        "defaultPrompt": [
+          "Give example.com a free site review.",
+          "Run the findability check on example.com.",
+          "How do I add a booking calendar to my website?",
+          "What tools does A&K Works have?"
+        ],
+        "brandColor": "#0F3D5E",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      },
+      "review": {
+        "commerce": false,
+        "commerce_description": "No purchases, plans or upgrades are offered in ChatGPT."
+      },
+      "publication": {
+        "countries": [
+          "US"
+        ],
+        "release_notes": "Website review, quick checks, playbooks and client site care in one connector."
+      }
+    }
+  }
+}

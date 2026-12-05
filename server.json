@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.vinutha-vedicherla/akworks",
+  "title": "A&K Works",
+  "description": "Free website checks and growth playbooks; sign-in adds A&K Works client site care.",
+  "websiteUrl": "https://akworks.app/ai-tools?utm_source=mcp-registry&utm_medium=directory",
+  "repository": {
+    "url": "https://github.com/vinutha-vedicherla/akworks-ai-plugins",
+    "source": "github"
+  },
+  "version": "0.2.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.akworks.app/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional. 'Bearer <free key from akworks.app/ai-skills>' for higher limits. Clients sign in with OAuth instead.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.akworks.app/public/mcp"
+    }
+  ]
+}

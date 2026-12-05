@@ -1,0 +1,25 @@
+{
+  "name": "akworks",
+  "owner": {
+    "name": "A & K Works LLC",
+    "email": "support@akworks.app"
+  },
+  "metadata": {
+    "description": "A&K Works plugins for Claude Code",
+    "version": "0.2.0"
+  },
+  "plugins": [
+    {
+      "name": "akworks",
+      "source": "./plugins/akworks",
+      "description": "Free website checks and growth playbooks from A&K Works, plus site care tools for signed-in A&K Works clients.",
+      "version": "0.2.0",
+      "author": {
+        "name": "A & K Works LLC"
+      },
+      "homepage": "https://akworks.app/ai-tools",
+      "license": "MIT",
+      "category": "productivity"
+    }
+  ]
+}
