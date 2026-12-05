@@ -1,0 +1,12 @@
+{
+  "name": "akworks",
+  "version": "0.2.0",
+  "description": "Free website checks and growth playbooks from A&K Works, plus site care tools for signed-in A&K Works clients.",
+  "mcpServers": {
+    "akworks": {
+      "url": "https://mcp.akworks.app/mcp",
+      "type": "http"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

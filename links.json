@@ -1,0 +1,8 @@
+{
+  "server": "https://mcp.akworks.app/mcp",
+  "public_only": "https://mcp.akworks.app/public/mcp",
+  "cursor_deeplink": "cursor://anysphere.cursor-deeplink/mcp/install?name=akworks&config=eyJ1cmwiOiJodHRwczovL21jcC5ha3dvcmtzLmFwcC9tY3AifQ%3D%3D",
+  "cursor_web": "https://cursor.com/install-mcp?name=akworks&config=eyJ1cmwiOiJodHRwczovL21jcC5ha3dvcmtzLmFwcC9tY3AifQ%3D%3D",
+  "vscode": "vscode:mcp/install?%7B%22name%22%3A%22akworks%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.akworks.app%2Fmcp%22%7D",
+  "claude_custom_connector": "https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=A%26K%20Works&connectorUrl=https%3A%2F%2Fmcp.akworks.app%2Fmcp"
+}
