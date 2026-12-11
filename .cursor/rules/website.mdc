@@ -1,0 +1,10 @@
+---
+description: Website rules — money, version, tests, SEO, human copy, mobile first, Google ADC (playbook)
+alwaysApply: true
+---
+
+# Website rules
+
+Common. Follow `.cursor/skills/playbook/rules/website/`.
+Phone layout comes first, including akworks.app. Follow `.cursor/skills/playbook/website/marketing/mobile-first/SKILL.md`.
+Do not apply financial-professional rules unless this site also has financial-professional.mdc.
